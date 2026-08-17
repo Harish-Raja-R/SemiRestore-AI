@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-08-17T13:37:15",
+  "dataset_structure": {},
+  "image_count": {
+    "degraded_images": 276,
+    "target_images": 3200,
+    "valid_pairs": 276,
+    "invalid_pairs": 0
+  },
+  "dimensions": {
+    "128x128 -> 256x256": 276
+  },
+  "data_type": {
+    "float32": 276
+  },
+  "value_statistics": {
+    "degraded": {
+      "min": -0.27692660689353943,
+      "max": 1.9384297132492065,
+      "mean": 0.4382559657096863,
+      "std": 0.2903723418712616,
+      "percentile_01": -0.0033466361928731203,
+      "percentile_1": 0.011472588405013084,
+      "percentile_50": 0.40149059891700745,
+      "percentile_99": 1.1304008960723877,
+      "percentile_999": 1.3247369527816772
+    },
+    "target": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.4382607936859131,
+      "std": 0.27816399931907654,
+      "percentile_01": 0.0018028693739324808,
+      "percentile_1": 0.011955585330724716,
+      "percentile_50": 0.41072162985801697,
+      "percentile_99": 0.9732483625411987,
+      "percentile_999": 0.9942628741264343
+    }
+  },
+  "validation_errors": [
+    "Degraded and target image counts mismatch: 276 vs 3200"
+  ],
+  "warnings": []
+}

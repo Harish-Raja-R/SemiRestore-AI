@@ -1,0 +1,16 @@
+{
+  "phase1": {
+    "checkpoint": false,
+    "config": true,
+    "normalization": false,
+    "results_csv": false
+  },
+  "phase2_best": {
+    "checkpoint": false,
+    "results_json": false
+  },
+  "notes": [
+    "Missing files are reported as false and must not be fabricated.",
+    "The Phase 1 checkpoint remains the fallback when present."
+  ]
+}

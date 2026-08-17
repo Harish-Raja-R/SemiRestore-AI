@@ -1,0 +1,10 @@
+Metric,Phase 1,Phase 2,Phase 3,Final
+PSNR,N/A,N/A,N/A,N/A
+SSIM,N/A,N/A,N/A,N/A
+MAE,N/A,N/A,N/A,N/A
+Edge-F1,N/A,N/A,N/A,N/A
+OOD performance,N/A,N/A,N/A,N/A
+Defect recall where available,N/A,N/A,N/A,N/A
+Latency,N/A,N/A,N/A,N/A
+Memory,N/A,N/A,N/A,N/A
+Parameters,N/A,N/A,N/A,N/A

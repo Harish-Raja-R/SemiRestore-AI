@@ -1,0 +1,4 @@
+model,phase,checkpoint,PSNR_mean,PSNR_std,SSIM_mean,SSIM_std,MAE_mean,EdgeF1_mean,gradient_similarity,OOD_PSNR,OOD_SSIM,OOD_EdgeF1,defect_recall,component_recall,component_iou,false_positive_rate,parameter_count,model_size_mb,latency_mean_ms,latency_median_ms,gpu_memory_mb
+nafnet_sr,Phase 1,checkpoints\phase1\PHASE_1_BEST.pt,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+degradation_conditioned_nafnet_sr,Phase 2,checkpoints\phase2\PHASE_2_BEST.pt,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+adaptive_restoration_sr,Phase 3,checkpoints\phase3\PHASE_3_BEST.pt,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

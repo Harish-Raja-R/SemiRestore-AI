@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "candidate": "candidate_a",
+      "phase": "Phase 1",
+      "deterministic": false,
+      "max_abs_diff": "N/A",
+      "mean_abs_diff": "N/A",
+      "relative_diff": "N/A",
+      "error": "Checkpoint file is missing."
+    },
+    {
+      "candidate": "candidate_b",
+      "phase": "Phase 2",
+      "deterministic": false,
+      "max_abs_diff": "N/A",
+      "mean_abs_diff": "N/A",
+      "relative_diff": "N/A",
+      "error": "Checkpoint file is missing."
+    },
+    {
+      "candidate": "candidate_c",
+      "phase": "Phase 3",
+      "deterministic": false,
+      "max_abs_diff": "N/A",
+      "mean_abs_diff": "N/A",
+      "relative_diff": "N/A",
+      "error": "Checkpoint file is missing."
+    }
+  ]
+}

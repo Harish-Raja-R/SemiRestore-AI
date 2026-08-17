@@ -1,0 +1,69 @@
+phase:
+  name: phase2
+  experiment: E2_optional_degradation_conditioning
+
+baseline:
+  checkpoint: ./artifacts/phase1_baseline/nafnet_sr_best.pt
+  freeze_baseline: true
+
+seed: 42
+
+data:
+  train_dir: ./data/train
+  val_dir: ./data/val
+  input_subdir: NoisyLR
+  target_subdir: GT
+  validation_ratio: 0.2
+  patch_size: 64
+  scale: 2
+
+model:
+  name: degradation_conditioned_nafnet_sr
+  base_channels: 32
+  num_blocks: 8
+  scale: 2
+
+synthetic_degradation:
+  enabled: true
+  probability: 0.5
+  speckle_sigma:
+    min: 0.00
+    max: 0.25
+  gaussian_sigma:
+    min: 0.00
+    max: 0.08
+  blur_sigma:
+    min: 0.0
+    max: 1.5
+  intensity_gain:
+    min: 0.90
+    max: 1.10
+  intensity_offset:
+    min: -0.03
+    max: 0.03
+
+degradation_estimation:
+  enabled: false
+  reason: Enable only when real labels exist or when explicitly training on known synthetic parameters.
+  embedding_dim: 16
+
+loss:
+  charbonnier_weight: 1.0
+  ssim_weight: 0.2
+  degradation_weight: 0.0
+  epsilon: 1.0e-3
+
+training:
+  epochs: 200
+  batch_size: 8
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+  gradient_clip: 1.0
+  gradient_accumulation_steps: 1
+  warmup_epochs: 5
+
+runtime:
+  device: auto
+  amp: true
+  num_workers: 4
+  pin_memory: true

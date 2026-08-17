@@ -1,0 +1,33 @@
+phase:
+  name: phase3
+  experiment: E0_BASELINE
+
+seed: 42
+
+baseline:
+  phase1_checkpoint: ./artifacts/baselines/phase1_nafnet_sr/best.pt
+  phase2_best_checkpoint: ./artifacts/baselines/phase2_best/best.pt
+
+data:
+  validation_ratio: 0.2
+  patch_size: 64
+  scale: 2
+
+model:
+  name: nafnet_sr
+  base_channels: 32
+  num_blocks: 8
+  scale: 2
+  max_parameter_budget: null
+  max_memory_budget_mb: null
+  max_latency_ms: null
+
+loss:
+  charbonnier_weight: 1.0
+  ssim_weight: 0.2
+  epsilon: 1.0e-3
+
+runtime:
+  amp: true
+  num_workers: 4
+  pin_memory: true

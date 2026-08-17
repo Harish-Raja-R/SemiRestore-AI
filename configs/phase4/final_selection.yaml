@@ -1,0 +1,35 @@
+seed: 42
+
+phase:
+  name: phase4
+  objective: final_validation_model_selection_and_optimization
+
+selection_priority:
+  - defect_preservation
+  - structural_fidelity
+  - ood_robustness
+  - reconstruction_quality
+  - inference_efficiency
+
+candidates:
+  phase1:
+    config: ./configs/nafnet_sr.yaml
+    checkpoint: ./artifacts/phase1_baseline/nafnet_sr_best.pt
+  phase2:
+    config: ./configs/phase2/degradation_aware.yaml
+    checkpoint: ./runs/phase2/checkpoints/best.pt
+  phase3:
+    config: ./configs/phase3/e4_multiscale.yaml
+    checkpoint: ./runs/phase3/checkpoints/best.pt
+
+runtime:
+  device: auto
+  final_precision: fp32
+  torch_compile: false
+  onnx_export: optional_after_pytorch_validation
+  tensorrt: optional_after_onnx_validation
+
+inference:
+  tiled: false
+  tile_size: 256
+  overlap: 32

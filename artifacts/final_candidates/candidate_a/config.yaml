@@ -1,0 +1,47 @@
+seed: 42
+
+data:
+  train_dir: ./data/train
+  val_dir: ./data/val
+  input_subdir: NoisyLR
+  target_subdir: GT
+  validation_ratio: 0.2
+  patch_size: 64
+  scale: 2
+
+normalization:
+  mode: common
+  epsilon: 1.0e-8
+
+model:
+  name: nafnet_sr
+  base_channels: 32
+  num_blocks: 8
+  scale: 2
+
+training:
+  epochs: 200
+  batch_size: 8
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+  gradient_clip: 1.0
+  gradient_accumulation_steps: 1
+  warmup_epochs: 5
+
+loss:
+  charbonnier_weight: 1.0
+  ssim_weight: 0.2
+  epsilon: 1.0e-3
+
+runtime:
+  device: auto
+  amp: true
+  amp_dtype: auto
+  num_workers: 4
+  pin_memory: true
+
+evaluation:
+  batch_size: 1
+  tiled: false
+  tile_size: null
+  tile_overlap: null

@@ -1,0 +1,55 @@
+phase:
+  name: phase3
+  experiment: E3_CHANNEL
+
+seed: 42
+
+data:
+  validation_ratio: 0.2
+  patch_size: 64
+  scale: 2
+
+model:
+  name: adaptive_restoration_sr
+  base_channels: 32
+  num_blocks: 4
+  scale: 2
+  local_branch: true
+  window_attention: true
+  channel_statistics: true
+  multiscale: false
+  max_parameter_budget: null
+  max_memory_budget_mb: null
+  max_latency_ms: null
+
+attention:
+  enabled: true
+  window_size: 8
+  num_heads: 4
+
+channel_branch:
+  enabled: true
+  embedding_dim: 16
+
+multiscale:
+  enabled: false
+  levels: 2
+
+training:
+  epochs: 200
+  batch_size: 8
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+  gradient_clip: 1.0
+  gradient_accumulation_steps: 1
+  warmup_epochs: 5
+
+loss:
+  charbonnier_weight: 1.0
+  ssim_weight: 0.2
+  epsilon: 1.0e-3
+
+runtime:
+  amp: true
+  num_workers: 4
+  pin_memory: true

@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "candidate": "candidate_a",
+      "phase": "Phase 1",
+      "model": "nafnet_sr",
+      "checkpoint": "checkpoints\\phase1\\PHASE_1_BEST.pt",
+      "config": "configs\\nafnet_sr.yaml",
+      "loads": false,
+      "valid": false,
+      "errors": [
+        "Checkpoint file is missing."
+      ],
+      "shapes": {}
+    },
+    {
+      "candidate": "candidate_b",
+      "phase": "Phase 2",
+      "model": "degradation_conditioned_nafnet_sr",
+      "checkpoint": "checkpoints\\phase2\\PHASE_2_BEST.pt",
+      "config": "configs\\phase2\\degradation_aware.yaml",
+      "loads": false,
+      "valid": false,
+      "errors": [
+        "Checkpoint file is missing."
+      ],
+      "shapes": {}
+    },
+    {
+      "candidate": "candidate_c",
+      "phase": "Phase 3",
+      "model": "adaptive_restoration_sr",
+      "checkpoint": "checkpoints\\phase3\\PHASE_3_BEST.pt",
+      "config": "configs\\phase3\\e4_multiscale.yaml",
+      "loads": false,
+      "valid": false,
+      "errors": [
+        "Checkpoint file is missing."
+      ],
+      "shapes": {}
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "pytorch": "2.8.0+cpu",
+  "cuda_available": false,
+  "cuda_version": null
+}
